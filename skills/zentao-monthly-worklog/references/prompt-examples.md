@@ -7,7 +7,7 @@ Recommend the confirmation-first prompt unless the user already approved a compl
 ```text
 使用 $zentao-monthly-worklog 完成首次配置。
 禅道账号：your-account
-禅道密码：your-password
+凭据使用本机安全配置或环境变量，不在对话中发送密码。
 代码工作区：D:\your-workspace
 Git 作者：Your Name、your.email@example.com
 先验证登录并列出我可访问的迭代，不要创建禅道数据。
